@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    # Only propose releases that are at least 7 days old, giving time for a
+    # compromised or broken version to be detected and withdrawn first.
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: devcontainers
     directory: /
