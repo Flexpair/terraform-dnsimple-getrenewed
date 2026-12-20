@@ -1,5 +1,5 @@
 output "ssl_certificate" {
-  description = ""
+  description = "The latest-expiring DNSimple SSL certificate for the subdomain, including the server certificate, certificate chain, root certificate, and private key."
   value       = data.dnsimple_certificate.last_expiring
   sensitive   = true
 }
